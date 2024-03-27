@@ -7,10 +7,8 @@ Texto Escopo
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
 ## 2.2 Instrução do problema
-|O problema seria|PROBLEMA|
-
+|O problema seria|a dificuldade no controle das informações quanto à vida acadêmica dos alunos|
+|----------------|----------------------------------------------------------------------------|
 |que afeta|Servidores e alunos...|
-
 |cujo impacto é|evasão escolar...|
-
-|e uma boa solução seria|um controle...|
+|e uma boa solução|um controle...|

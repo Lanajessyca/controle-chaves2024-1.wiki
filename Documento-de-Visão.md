@@ -17,8 +17,12 @@ Em um ambiente onde a segurança é primordial, cada entrega de chave requer um 
 ## 2.3 Instrução de posição do produto
 |Para|o corpo docente e responsáveis|
 |----|------------------------------|
-|que|
-|o(a)|
-que|
-|diferente do|
-|nosso produto|
+|que|necessitam de uma ferramenta para o controle das entrega das chaves|
+|o(a)|Projeto Keys é uma aplicação web|
+que|identifica o servidor e/ou aluno de posse da chave e o momento(data e hora) de entrega e devolução.|
+|diferente do|método atual e manual|
+|nosso produto|é uma alternativa segura e eficiente para o controle de entrega/posse das chaves.|
+# 3 Descrições da parte interessada
+## 3.1 Resumo da parte interessada
+
+

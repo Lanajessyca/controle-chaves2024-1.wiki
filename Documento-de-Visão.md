@@ -8,3 +8,9 @@ Texto Escopo
 ## 2.1 Oportunidade de Negócios
 ## 2.2 Instrução do problema
 |O problema seria|PROBLEMA|
+
+|que afeta|Servidores e alunos...|
+
+|cujo impacto é|evasão escolar...|
+
+|e uma boa solução seria|um controle...|

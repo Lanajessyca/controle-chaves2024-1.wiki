@@ -6,4 +6,4 @@
 |US03|Como professor, gostaria de ver todas as autorizações que já realizei e ver uma tabela com essas informações.|
 |US04|Como aluno, gostaria de cancelar uma autorização e receber uma confirmação da operaçaõ.|
 |US05|Como aluno, gostaria de gerar uma autorização temporária e receber a confirmação da operação.|
-|US06|Como aluno, gostaria de "pegar uma Chave" e espero uma confirmaçao da operaçaõ.|
+|US06|Como aluno, gostaria de "pegar uma Chave" e es

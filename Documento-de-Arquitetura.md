@@ -5,21 +5,31 @@ Este documento possui como finalidade a elucidação das questões relacionadas 
 Este artefato documenta assuntos relacionados a visões de casos de uso e de lógica do projeto.
 # 2. Visão dos Casos de Uso 
 ![lana drawio](https://github.com/Lanajessyca/controle-chaves2024-1/assets/163914970/a04d6932-43dc-48c0-a548-00cca9c5afff)
-
-
-
-
-
-
-
-
-
-
-
-
 ## 2.1 Atores de Casos de Uso
 Ator|Descrição
 |---|---------|
 |Usuário|É o perfil comum de acesso ao sistema: alunos e terceirizados.|
 |Servidor|Docentes e Técnicos Administrativos.|
 |Vigilante|Perfil responsável por gerenciar posse das chaves.|
+# 3. Visão logica
+## 3.1 Classes
+![Cópia de lanna drawio](https://github.com/user-attachments/assets/b5396be4-c83a-4609-a408-0451cc6fc602)
+
+
+
+## 3.2 Colaboração entre classes
+O objetivo deste tópico é apresentar as principais colaborações entre as classes para executar dentro do sistema.
+## 3.3 Cartão CRC 
+
+
+
+
+
+
+
+
+
+
+
+
+

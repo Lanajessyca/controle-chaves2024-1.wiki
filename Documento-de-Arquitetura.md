@@ -22,6 +22,8 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 ## 3.3 Cartão CRC 
 
 
+![Captura de tela de 2024-08-20 16-08-53](https://github.com/user-attachments/assets/fe514e53-0a39-4940-a6d7-7863c7dcdec3)
+
 
 
 

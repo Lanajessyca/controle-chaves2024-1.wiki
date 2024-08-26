@@ -34,6 +34,8 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 - Criar objeto Chave.
 - Verificar se a chave está disponível.
 - Verificar se o usuário tem autorização.
+- Add data de entrega da chave.
+- Mudar a Chave para indisponível. 
 
 
 

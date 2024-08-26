@@ -37,6 +37,11 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 - Add data de entrega da chave.
 - Mudar a Chave para indisponível. 
 
+**Responsabilidade**: devolver() - Retirar a posse da chave para um usuário.
+- Verificar se a chave existe.
+- Pesquisar a chave informada.
+- Cadastrar a data da devolução da chave.
+- Mudar a chave para disponível.
 
 
 

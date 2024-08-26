@@ -24,10 +24,16 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 
 ![Captura de tela de 2024-08-20 16-08-53](https://github.com/user-attachments/assets/fe514e53-0a39-4940-a6d7-7863c7dcdec3)
 
+### 3.2.2 Lógica das Responsabilidades
+**Classes**: posse 
 
-
-
-
+**Responsabilidade**: cadastrar() - Cadastrar a posse de uma chave para um usuário.
+- Verificar se o Usuário(matricula) existe.
+- Criar objeto usuário com a matrícula repassada 
+- Verificar se a chave(código) existe.
+- Criar objeto Chave.
+- Verificar se a chave está disponível.
+- Verificar se o usuário tem autorização.
 
 
 

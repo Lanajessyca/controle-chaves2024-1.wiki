@@ -44,8 +44,15 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 - Add a data da devolução da chave.
 - Mudar a chave para disponível.
 
+**Responsabilidade**: Pesquisar() - Pesquisar a posse da chave.
+- Se uma chave for informada, Verificar se a chave existe.
+- Exibir os dados do Usuário que está com a chave.
+- Caso contrário, se um usuário for informado, Verificar se esse usuário existe.
+- Exibir os dados da Chave que está de posse do usuário.
 
+**Responsabilidade**: emAberto() - Listar todas as chaves não devolvidas.
+-
 
+**Responsabilidade**: notificação () - Gerar notificação para todos os usuários que não devolveream as chaves.
 
-
-
+**Responsabilidade**: transferir () - Transferir a posse de um chave para outro usuário.

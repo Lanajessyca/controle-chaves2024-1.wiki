@@ -51,7 +51,6 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 - Exibir os dados da Chave que está de posse do usuário.
 
 **Responsabilidade**: emAberto() - Listar todas as chaves não devolvidas.
--
 
 **Responsabilidade**: notificação () - Gerar notificação para todos os usuários que não devolveream as chaves.
 

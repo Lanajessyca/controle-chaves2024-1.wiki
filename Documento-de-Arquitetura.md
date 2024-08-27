@@ -55,5 +55,9 @@ O objetivo deste tópico é apresentar as principais colaborações entre as cla
 - Retornar as posses que estão em aberto.
 
 **Responsabilidade**: notificação () - Gerar notificação para todos os usuários que não devolveram as chaves.
-- 
+- Identificação dos usuários.
+- Geração da notificação do usuário que não devolveu a chave.
+
 **Responsabilidade**: transferir () - Transferir a posse de um chave para outro usuário.
+- Mudar a posse para outro usuário.
+- Verificar se o usuário(matrícula) existe.
